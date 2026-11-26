@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Statistik Indonesia — Penduduk, Ekonomi, Kerja, Kemiskinan &amp; IPM</title>
+<meta name="description" content="Potret angka resmi Indonesia dari BPS dan Dukcapil: penduduk 287,2 juta jiwa, ekonomi tumbuh 5,11%, inflasi 2,92%, IPM 76,59.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <div class="brand">
+      <span class="flag" aria-hidden="true"><i></i></span>
+      <div>
+        <strong>Statistik Indonesia</strong>
+        <span>Portal data resmi · BPS &amp; Dukcapil Kemendagri</span>
+      </div>
+    </div>
+    <div class="updated">Diperbarui <b id="updated-date">26 November 2026</b></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="kicker">Republik Indonesia · 38 provinsi · Data resmi</p>
+    <h1>Indonesia dalam angka</h1>
+    <p class="lede" id="hero-lede">Potret angka resmi Indonesia — penduduk, ekonomi, ketenagakerjaan, kemiskinan, dan pembangunan manusia.</p>
+    <div class="kpis" id="kpis"></div>
+    <p class="hero-note">Angka-angka di bawah ini berasal dari rilis resmi Badan Pusat Statistik (BPS) dan Ditjen Dukcapil Kemendagri. Setiap bagian mencantumkan tahun dan sumber datanya.</p>
+  </section>
+
+  <nav class="toc" aria-label="Daftar isi">
+    <a href="#penduduk">Penduduk</a>
+    <a href="#ekonomi">Ekonomi</a>
+    <a href="#kerja">Ketenagakerjaan</a>
+    <a href="#miskin">Kemiskinan</a>
+    <a href="#ipm">IPM</a>
+    <a href="#provinsi">Provinsi</a>
+    <a href="#sumber">Sumber Data</a>
+  </nav>
+
+  <section class="card" id="penduduk">
+    <div class="card-head">
+      <div>
+        <h2>Penduduk</h2>
+        <p class="sub">Jumlah dan sebaran penduduk Indonesia</p>
+      </div>
+      <span class="tag">BPS · Dukcapil</span>
+    </div>
+    <div class="grid-2">
+      <div>
+        <h3>Tren penduduk, pertengahan tahun (juta jiwa)</h3>
+        <div class="chart" id="chart-population" role="img" aria-label="Grafik garis tren penduduk 2023 sampai 2026"></div>
+        <p class="fine">Sumber: BPS, proyeksi penduduk pertengahan tahun.</p>
+      </div>
+      <div>
+        <h3>Sebaran menurut pulau</h3>
+        <div class="bars" id="bars-island"></div>
+        <p class="fine" id="island-note"></p>
+        <ul class="notes" id="population-notes"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" id="ekonomi">
+    <div class="card-head">
+      <div>
+        <h2>Ekonomi</h2>
+        <p class="sub">Pertumbuhan, inflasi, dan struktur PDB</p>
+      </div>
+      <span class="tag">BPS · 2025</span>
+    </div>
+    <div class="grid-2">
+      <div>
+        <h3>Pertumbuhan ekonomi &amp; inflasi 2021–2025 (%)</h3>
+        <div class="chart" id="chart-growth" role="img" aria-label="Grafik batang pertumbuhan ekonomi dan garis inflasi 2021 sampai 2025"></div>
+        <p class="fine">Batang: pertumbuhan ekonomi (y-on-y). Garis: inflasi tahunan. Sumber: BPS.</p>
+      </div>
+      <div>
+        <h3>Struktur PDB, triwulan IV 2025</h3>
+        <div class="bars" id="bars-sectors"></div>
+        <p class="fine">Pangsa lima lapangan usaha terbesar terhadap PDB. Sumber: BPS.</p>
+        <div class="mini-cards" id="gdp-cards"></div>
+      </div>
+    </div>
+    <div class="quarters">
+      <h3>Pertumbuhan per triwulan 2025 (y-on-y)</h3>
+      <div class="qrow" id="quarters"></div>
+    </div>
+  </section>
+
+  <section class="card" id="kerja">
+    <div class="card-head">
+      <div>
+        <h2>Ketenagakerjaan</h2>
+        <p class="sub">Pengangguran terbuka terus menurun sejak 2021</p>
+      </div>
+      <span class="tag">BPS</span>
+    </div>
+    <div class="grid-2">
+      <div>
+        <h3>Tingkat Pengangguran Terbuka, Agustus (%)</h3>
+        <div class="chart" id="chart-tpt" role="img" aria-label="Grafik batang tingkat pengangguran terbuka 2021 sampai 2025"></div>
+        <p class="fine">TPT Agustus 2025: 4,85% — terendah dalam lima tahun terakhir. Sumber: BPS.</p>
+      </div>
+      <div class="mini-cards stack" id="labour-cards"></div>
+    </div>
+  </section>
+
+  <section class="card" id="miskin">
+    <div class="card-head">
+      <div>
+        <h2>Kemiskinan</h2>
+        <p class="sub">Turun berturut-turut sejak Maret 2023</p>
+      </div>
+      <span class="tag">BPS · Sep 2025</span>
+    </div>
+    <div class="grid-2">
+      <div>
+        <h3>Persentase penduduk miskin (%)</h3>
+        <div class="chart" id="chart-poverty" role="img" aria-label="Grafik garis tingkat kemiskinan September 2024 sampai September 2025"></div>
+        <p class="fine" id="poverty-note"></p>
+      </div>
+      <div class="mini-cards stack" id="poverty-cards"></div>
+    </div>
+  </section>
+
+  <section class="card" id="ipm">
+    <div class="card-head">
+      <div>
+        <h2>Indeks Pembangunan Manusia</h2>
+        <p class="sub">Kategori Tinggi — naik konsisten sejak 2020</p>
+      </div>
+      <span class="tag">BPS · 2026</span>
+    </div>
+    <div class="grid-2">
+      <div>
+        <h3>IPM Indonesia 2022–2026</h3>
+        <div class="chart" id="chart-hdi" role="img" aria-label="Grafik garis IPM Indonesia 2022 sampai 2026"></div>
+        <p class="fine">IPM 2026: 76,59 (+0,69 poin dari 75,90 pada 2025). Sumber: BPS, 5 November 2026.</p>
+      </div>
+      <div>
+        <h3>Komponen IPM 2026</h3>
+        <div class="mini-cards stack" id="hdi-components"></div>
+        <h3 class="mt">IPM provinsi tertinggi</h3>
+        <div class="bars" id="bars-hdi"></div>
+        <p class="fine">Terendah: Papua Pegunungan 55,25. Sumber: BPS.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" id="provinsi">
+    <div class="card-head">
+      <div>
+        <h2>Penduduk per provinsi, 2025</h2>
+        <p class="sub">34 provinsi terverifikasi · klik tajuk kolom untuk mengurutkan</p>
+      </div>
+      <span class="tag">BPS</span>
+    </div>
+    <div class="table-tools">
+      <input type="search" id="prov-search" placeholder="Cari provinsi…" aria-label="Cari provinsi">
+      <span class="count" id="prov-count"></span>
+    </div>
+    <div class="table-wrap">
+      <table id="prov-table">
+        <thead>
+          <tr>
+            <th data-key="rank">#</th>
+            <th data-key="name">Provinsi</th>
+            <th data-key="pop">Penduduk (ribu jiwa)</th>
+            <th data-key="share">Pangsa (%)</th>
+            <th data-key="density">Kepadatan (jiwa/km²)</th>
+          </tr>
+        </thead>
+        <tbody id="prov-body"></tbody>
+      </table>
+    </div>
+    <p class="fine" id="prov-note"></p>
+  </section>
+
+  <section class="card" id="sumber">
+    <div class="card-head">
+      <div>
+        <h2>Sumber Data</h2>
+        <p class="sub">Semua angka di situs ini berasal dari rilis resmi berikut</p>
+      </div>
+    </div>
+    <ol class="sources" id="sources"></ol>
+    <p class="fine">Catatan: angka penduduk memakai dua sumber yang berbeda sifatnya — proyeksi BPS (berbasis sensus) dan data administrasi Dukcapil (berbasis pencatatan sipil). Keduanya dicantumkan dengan label masing-masing dan tidak dicampur dalam satu deret. Situs ini bukan situs resmi BPS; dibuat sebagai karya entri bounty make.fun.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Statistik Indonesia</strong> — dibuat oleh @drac-ximer untuk bounty make.fun “Make the best national statistics site”. Data: BPS &amp; Dukcapil Kemendagri.</p>
+    <p class="fine">Seluruh grafik digambar dari data di atas tanpa pustaka eksternal dan tanpa koneksi jaringan.</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
